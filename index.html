@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects</title>
+  <meta name="description" content="Portfolio of embedded systems builder: custom PCBs, STM32 flight controllers, competition robots and more.">
+  <meta property="og:title" content="Embedded Systems Portfolio">
+  <meta property="og:description" content="From LEGO cranes to custom flight controllers - years of building robots, PCBs and machines.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HERO ========== -->
+  <header class="hero">
+    <p class="hero-role" id="site-role"></p>
+    <h1 id="site-name">Your Name</h1>
+    <p class="hero-build">I build <span class="rotating-word" id="rotating-word">robots</span></p>
+    <p class="hero-tagline" id="site-tagline"></p>
+    <nav class="social-links" id="social-links"></nav>
+    <div class="hero-stats" id="hero-stats"></div>
+  </header>
+
+  <main>
+    <!-- ========== FEATURED ========== -->
+    <section class="section" id="featured-section">
+      <h2 class="section-title reveal">Featured work</h2>
+      <div class="featured-grid" id="featured-grid"></div>
+    </section>
+
+    <!-- ========== JOURNEY TIMELINE ========== -->
+    <section class="section" id="journey-section">
+      <h2 class="section-title reveal">The journey</h2>
+      <p class="section-sub reveal">Every builder starts somewhere. Here's how LEGO turned into flight controllers.</p>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills-section">
+      <h2 class="section-title reveal">Toolbox</h2>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- ========== ALL PROJECTS ========== -->
+    <section class="section" id="all-projects-section">
+      <h2 class="section-title reveal">All projects</h2>
+      <div class="filters" id="filters"></div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+  </main>
+
+  <!-- ========== DASHBOARD FOOTER ========== -->
+  <footer class="dashboard">
+    <div class="stat">
+      <span class="stat-number" id="stat-views">–</span>
+      <span class="stat-label">total views</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number" id="stat-projects">–</span>
+      <span class="stat-label">projects</span>
+    </div>
+    <div class="stat" id="stat-new-wrap" hidden>
+      <span class="stat-number" id="stat-new">–</span>
+      <span class="stat-label">new since your last visit</span>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
